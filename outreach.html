@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Outreach Mission | Spiritwave Gospel Mission</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Professional, modern fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;400&family=Lora:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+         :root {
+            --overlay: rgba(28, 34, 55, 0.75);
+            --primary: #183b6b;
+            --accent: #00cfff;
+            --gold: #e0b354;
+            --white: #fff;
+            --shadow: 0 8px 40px rgba(24, 59, 107, 0.13);
+            --radius-lg: 28px;
+        }
+        
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'Montserrat', Arial, sans-serif;
+            background: var(--primary);
+            color: var(--white);
+            position: relative;
+            /* Background image of a crowd */
+            background-image: url('https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            /* Fallback color */
+            background-blend-mode: darken;
+        }
+        
+        .bg-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: var(--overlay);
+            z-index: 0;
+        }
+        
+        header {
+            position: relative;
+            text-align: center;
+            padding: 74px 28px 48px 28px;
+            z-index: 2;
+        }
+        
+        header h1 {
+            font-family: 'Lora', serif;
+            font-size: 2.6rem;
+            font-weight: 700;
+            letter-spacing: 0.01em;
+            margin-bottom: 12px;
+            color: var(--accent);
+            text-shadow: 0 2px 14px var(--primary), 0 0 8px var(--accent);
+        }
+        
+        header p {
+            font-size: 1.22rem;
+            color: var(--gold);
+            font-family: 'Montserrat', Arial, sans-serif;
+            margin-bottom: 7px;
+            text-shadow: 0 1px 7px var(--primary);
+        }
+        
+        .main-content {
+            position: relative;
+            max-width: 650px;
+            margin: 0 auto 0 auto;
+            background: rgba(28, 34, 55, 0.89);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow);
+            padding: 56px 32px 38px 32px;
+            min-height: 260px;
+            z-index: 2;
+            margin-bottom: 50px;
+            margin-top: 0;
+            overflow: hidden;
+            border: 2.5px solid rgba(0, 207, 255, 0.09);
+        }
+        
+        .main-content h2 {
+            font-family: 'Montserrat', Arial, sans-serif;
+            color: var(--accent);
+            font-size: 1.65rem;
+            margin-bottom: 18px;
+            letter-spacing: 0.01em;
+            font-weight: 700;
+            text-align: left;
+        }
+        
+        .main-content p {
+            color: var(--white);
+            font-size: 1.17rem;
+            font-family: 'Lora', serif;
+            margin-bottom: 26px;
+            line-height: 2;
+            letter-spacing: 0.01em;
+        }
+        
+        .evangelism-btn {
+            display: inline-block;
+            padding: 15px 42px;
+            background: linear-gradient(90deg, var(--accent) 0%, var(--gold) 100%);
+            color: var(--primary);
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-weight: 700;
+            font-size: 1.15rem;
+            border: none;
+            border-radius: 40px;
+            box-shadow: 0 2px 14px 0 var(--accent);
+            text-decoration: none;
+            transition: background 0.2s, color 0.18s, box-shadow 0.18s, transform 0.12s;
+            cursor: pointer;
+            text-align: center;
+            outline: none;
+            margin-top: 10px;
+            margin-bottom: 10px;
+            letter-spacing: 0.04em;
+        }
+        
+        .evangelism-btn:hover,
+        .evangelism-btn:focus {
+            background: linear-gradient(90deg, var(--primary) 0%, var(--gold) 100%);
+            color: var(--white);
+            box-shadow: 0 8px 32px 0 var(--accent);
+            transform: translateY(-2px) scale(1.04);
+        }
+        
+        .deco1,
+        .deco2 {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.07;
+            pointer-events: none;
+            z-index: 1;
+        }
+        
+        .deco1 {
+            left: -50px;
+            top: -30px;
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(120deg, var(--gold) 0%, transparent 80%);
+        }
+        
+        .deco2 {
+            right: -38px;
+            bottom: -28px;
+            width: 75px;
+            height: 75px;
+            background: linear-gradient(60deg, var(--accent) 0%, transparent 100%);
+        }
+        
+        @media (max-width: 700px) {
+            header h1 {
+                font-size: 1.32rem;
+            }
+            .main-content {
+                padding: 18px 6vw;
+            }
+            .evangelism-btn {
+                padding: 12px 10vw;
+                font-size: 1.03rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bg-overlay"></div>
+    <header>
+        <h1>Outreach Mission</h1>
+        <p>Carrying the Light of Christ through Evangelism</p>
+    </header>
+    <main class="main-content">
+        <div class="deco1"></div>
+        <div class="deco2"></div>
+        <h2>Evangelism & Impact</h2>
+        <p>
+            <!-- Write your outreach content here! -->
+            Join our church in reaching communities near and far with the Gospel. Our outreach mission stands as a beacon of hope, sharing love, compassion, and faith with every crowd and every heart.
+        </p>
+        <div style="text-align:center;">
+            <a href="involved.html" class="evangelism-btn" target="_blank" rel="noopener" id="evangelismBtn">
+        Get Involved
+      </a>
+        </div>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Join Spiritwave Gospel Mission Online</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Inter, sans-serif;
+            background: linear-gradient(180deg, #001437, #002f6c);
+            color: #e9f3ff;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        
+        header {
+            padding: 2rem 1rem 1rem;
+        }
+        /* LOGO STYLING */
+        
+        .logo {
+            width: 180px;
+            height: auto;
+            display: block;
+            margin: 0 auto 1.2rem;
+            filter: drop-shadow(0 0 10px rgba(255, 214, 107, 0.5));
+        }
+        
+        h1 {
+            color: #ffd66b;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        h2 {
+            color: #ffd66b;
+            font-size: 1.4rem;
+            margin-top: 2rem;
+        }
+        
+        section {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            line-height: 1.7;
+            text-align: left;
+        }
+        
+        section p {
+            color: #e9f3ff;
+        }
+        
+        form {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 18px;
+            padding: 2rem;
+            margin: 2rem auto;
+            width: 90%;
+            max-width: 520px;
+            box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+        }
+        
+        input,
+        textarea {
+            width: 100%;
+            padding: 0.8rem;
+            margin: 0.6rem 0;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+        
+        input[type="checkbox"] {
+            width: auto;
+            margin-right: 0.5rem;
+            transform: scale(1.2);
+        }
+        
+        label {
+            display: flex;
+            align-items: center;
+            font-size: 0.95rem;
+            color: #ffd66b;
+        }
+        
+        input[type="submit"] {
+            background: linear-gradient(180deg, #ffd66b, #fbc94a);
+            color: #002f6c;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 999px;
+            transition: 0.3s;
+            margin-top: 1rem;
+        }
+        
+        input[type="submit"]:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(255, 214, 107, 0.4);
+        }
+        
+        a {
+            color: #ffd66b;
+            text-decoration: none;
+        }
+        
+        footer {
+            margin-top: 3rem;
+            padding: 1rem;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 600px) {
+            .logo {
+                width: 150px;
+            }
+            h1 {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <!-- ✅ Your logo image (already uploaded) -->
+        <img src="SWGM PNG.png" alt="Spiritwave Gospel Mission Logo" class="logo">
+        <h1>Become an Online Member</h1>
+        <p>Welcome to Spiritwave Gospel Mission! Join our growing family of believers around the world.</p>
+    </header>
+
+    <section>
+        <h2>Receive Jesus Christ Today</h2>
+        <p>Salvation is the greatest gift God has given humanity. No matter who you are or what you’ve done, God loves you and sent His Son, Jesus Christ, to die for your sins. Through Him, you can have forgiveness, peace, and a brand-new life.</p>
+        <p>Romans 10:9 says, <em>“If you confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved.”</em> This is your moment to begin a new life in Christ.</p>
+        <p>If you would like to receive Jesus as your Lord and Savior, pray this prayer from your heart:</p>
+        <p><em>“Lord Jesus, I thank You for loving me. I believe You died for my sins and rose again for my justification. Today, I receive You as my Lord and Savior. Forgive me of all my sins. Make me Your child. Thank You for saving me. Amen.”</em></p>
+        <p>If you just prayed that prayer, congratulations! Welcome to the family of God. Please fill the form below so we can reach out to you and help you grow in your new faith.</p>
+    </section>
+
+    <form action="https://formspree.io/f/mnngrqng" method="POST">
+        <label><input type="checkbox" name="saved"> I just received Jesus Christ as my Lord and Savior</label>
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+        <input type="text" name="location" placeholder="City / Country" required>
+        <textarea name="message" rows="4" placeholder="Prayer Request or Comment"></textarea>
+        <input type="submit" value="Submit Membership Form">
+    </form>
+
+    <footer>
+        <a href="test.html">← Back to Homepage</a>
+        <p>&copy; <span id="year"></span> Spiritwave Gospel Mission</p>
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>

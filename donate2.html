@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Donate | Spiritwave Gospel Mission (SWGM)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Fonts for modern, friendly look -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;400&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+         :root {
+            --primary: #183b6b;
+            --accent: #00cfff;
+            --bg: #f1fcf7;
+            --section-bg: #e6f4fa;
+            --white: #fff;
+            --green: #1bbd6c;
+            --green-dark: #0b7840;
+            --deep-blue: #0f2747;
+            --text: #1a2331;
+            --grey: #6c7a89;
+        }
+        
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto', Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+        
+        header {
+            background: linear-gradient(95deg, var(--green) 80%, var(--accent) 100%);
+            color: var(--white);
+            text-align: center;
+            padding: 48px 18px 32px 18px;
+            border-radius: 0 0 32px 32px;
+            position: relative;
+            box-shadow: 0 4px 18px rgba(27, 189, 108, 0.08);
+        }
+        
+        header h1 {
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-size: 2.4rem;
+            letter-spacing: 0.01em;
+            margin-bottom: 14px;
+            font-weight: 700;
+        }
+        
+        header p {
+            font-size: 1.19rem;
+            margin: 0 0 12px 0;
+            font-weight: 500;
+            letter-spacing: 0.01em;
+        }
+        
+        .donate-container {
+            max-width: 900px;
+            margin: 38px auto 0 auto;
+            background: var(--section-bg);
+            border-radius: 18px;
+            box-shadow: 0 6px 24px rgba(16, 75, 71, 0.08);
+            padding: 44px 24px 30px 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 42px;
+        }
+        
+        section {
+            background: var(--white);
+            border-radius: 14px;
+            box-shadow: 0 2px 8px rgba(27, 189, 108, 0.06);
+            padding: 30px 22px 20px 22px;
+        }
+        
+        h2 {
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-size: 1.6rem;
+            color: var(--green-dark);
+            margin-bottom: 14px;
+        }
+        /* Bank Details Section */
+        
+        .bank-details {
+            font-size: 1.13rem;
+            line-height: 2;
+            color: var(--deep-blue);
+            background: #e7f9ee;
+            border-left: 5px solid var(--green);
+            padding: 18px 18px 18px 32px;
+            border-radius: 8px;
+            margin-bottom: 12px;
+        }
+        /* Project Cards */
+        
+        .projects-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            margin-top: 16px;
+        }
+        
+        .project-card {
+            background: linear-gradient(110deg, var(--white) 60%, #d4eaff 100%);
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0, 207, 255, 0.08);
+            padding: 18px 22px 18px 18px;
+            flex: 1 1 250px;
+            min-width: 210px;
+            max-width: 320px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: space-between;
+            border-left: 4px solid var(--accent);
+            position: relative;
+        }
+        
+        .project-card h3 {
+            font-family: 'Montserrat', Arial, sans-serif;
+            color: var(--primary);
+            font-size: 1.13rem;
+            margin: 0 0 8px 0;
+            font-weight: 700;
+            letter-spacing: 0.01em;
+        }
+        
+        .project-card p {
+            font-size: 1.01rem;
+            margin-bottom: 16px;
+            color: var(--text);
+        }
+        
+        .project-btn {
+            background: var(--green);
+            color: var(--white);
+            padding: 10px 26px;
+            border-radius: 7px;
+            font-weight: bold;
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-size: 1.01rem;
+            text-decoration: none;
+            border: none;
+            margin-top: 4px;
+            letter-spacing: 0.02em;
+            box-shadow: 0 2px 8px rgba(27, 189, 108, 0.13);
+            transition: background 0.18s, color 0.18s, box-shadow 0.16s;
+            cursor: pointer;
+        }
+        
+        .project-btn:hover {
+            background: var(--deep-blue);
+            color: var(--accent);
+        }
+        /* Help Text */
+        
+        .help-section {
+            background: #f6fff8;
+            border-left: 5px solid var(--green-dark);
+            border-radius: 8px;
+            padding: 18px 20px 18px 32px;
+            margin-top: 16px;
+            font-size: 1.11rem;
+            color: var(--green-dark);
+        }
+        /* Section Dividers */
+        
+        section:not(:first-child) {
+            margin-top: 22px;
+        }
+        
+        section:not(:first-child)::before {
+            content: "";
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent) 0%, var(--green) 100%);
+            margin: 0 auto 14px auto;
+            border-radius: 2px;
+            opacity: 0.19;
+        }
+        /* Responsive Design */
+        
+        @media (max-width: 900px) {
+            .donate-container {
+                padding: 22px 4vw 18px 4vw;
+            }
+            .projects-list {
+                flex-direction: column;
+                gap: 14px;
+            }
+            .project-card {
+                max-width: unset;
+            }
+        }
+        
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.3rem;
+            }
+            h2 {
+                font-size: 1.09rem;
+            }
+            section {
+                padding: 18px 6px;
+            }
+            .bank-details,
+            .help-section {
+                padding: 12px 8px 12px 14px;
+                font-size: 1.02rem;
+            }
+        }
+        /* Back Home Button */
+        
+        .back-btn {
+            display: inline-block;
+            position: fixed;
+            top: 22px;
+            left: 20px;
+            z-index: 10;
+            padding: 9px 16px;
+            background: var(--primary);
+            color: var(--white);
+            border-radius: 7px;
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-weight: 600;
+            text-decoration: none;
+            font-size: 1.03rem;
+            box-shadow: 0 2px 8px rgba(24, 59, 107, 0.08);
+            transition: background 0.18s, color 0.18s;
+            border: none;
+        }
+        
+        .back-btn:hover {
+            background: var(--green-dark);
+            color: var(--accent);
+        }
+        
+        @media (max-width: 700px) {
+            .back-btn {
+                position: static;
+                margin-bottom: 24px;
+                display: block;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <a href="test.html" class="back-btn">&#8592; Back to Home</a>
+    <header>
+        <h1>Support Spiritwave Gospel Mission</h1>
+        <p>Your generosity helps us reach more lives and fulfill our mission: <br>
+            <strong>"Reviving the saints and reaching the world for Christ."</strong>
+        </p>
+    </header>
+    <main class="donate-container">
+        <!-- BANK DETAILS SECTION -->
+        <section>
+            <h2>Donate via Bank Transfer</h2>
+            <div class="bank-details">
+                <strong>Bank Name:</strong> UBA<br>
+                <strong>Account Name:</strong>Spiritwave Gospel Mission<br>
+                <strong>Account Number:</strong>1016238308<br>
+
+            </div>
+            <p style="font-size: 0.98rem; color: var(--grey);">Please include your name and purpose in the description if possible. Thank you for your support!</p>
+        </section>
+
+        <!-- HELP IN PROJECTS SECTION -->
+        <section>
+            <h2>Help in Projects</h2>
+            <p>
+                Your support makes our outreach, community, and building projects possible. You can make a difference in any of these areas:
+            </p>
+            <div class="projects-list">
+                <div class="project-card">
+                    <h3>Church Building Fund</h3>
+                    <p>Help us complete our church structure and provide a welcoming space for worship and community events.</p>
+                    <a href="building.html" class="project-btn">Support Building</a>
+                </div>
+                <div class="project-card">
+                    <h3>Outreach Mission</h3>
+                    <p>Partner with us to reach more souls through evangelism, charity, and missions in our community and beyond.</p>
+                    <a href="outreach.html" class="project-btn">Help Outreach</a>
+                </div>
+                <div class="project-card">
+                    <h3>Writings Project</h3>
+                    <p>Assist us in finances to enhance and spread our books</p>
+                    <a href="project.html" class="project-btn">Help Project</a>
+                </div>
+            </div>
+            <div class="help-section">
+                <strong>Have questions or want to volunteer and become an official partner?</strong><br> Contact us at <a href="mailto:[spiritwavegospelmission@gmail.com]">OUR OFFICIAL GMAIL</a> or call +23480818258.<br> We appreciate every gift and every
+                helping hand!
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>

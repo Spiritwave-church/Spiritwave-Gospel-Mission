@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Volunteer / Get Involved — Spiritwave Gospel Mission</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', Arial, sans-serif;
+            background: #f4f8fc;
+            color: #183b6b;
+            margin: 0;
+            padding: 32px;
+        }
+        
+        .card {
+            max-width: 760px;
+            margin: 20px auto;
+            background: #fff;
+            padding: 28px;
+            border-radius: 12px;
+            box-shadow: 0 8px 30px rgba(24, 59, 107, 0.06);
+        }
+        
+        h1 {
+            margin: 0 0 6px 0;
+            color: #132c50;
+        }
+        
+        p.lead {
+            margin: 0 0 18px 0;
+            color: #4a627b;
+        }
+        
+        .form-group {
+            margin-bottom: 14px;
+        }
+        
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 6px;
+            font-size: 0.98rem;
+            color: #183b6b;
+        }
+        
+        input[type=text],
+        input[type=email],
+        input[type=tel],
+        textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border-radius: 8px;
+            border: 1px solid #d7e1ee;
+            background: #f7fbff;
+            font-size: 1rem;
+        }
+        
+        textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+        
+        .checks {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .checks label {
+            font-weight: 400;
+        }
+        
+        .row {
+            display: flex;
+            gap: 12px;
+        }
+        
+        .submit {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 12px 28px;
+            background: linear-gradient(90deg, #00cfff 0%, #183b6b 100%);
+            color: #fff;
+            border-radius: 999px;
+            border: none;
+            font-weight: 700;
+            text-decoration: none;
+            cursor: pointer;
+        }
+        
+        .note {
+            font-size: 0.92rem;
+            color: #6b7b8f;
+            margin-top: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="card" role="main">
+        <h1>Volunteer Sign‑Up</h1>
+        <p class="lead">Thank you for stepping up to serve. Fill the form below and we'll contact you soon.</p>
+
+        <!-- Replace the action URL with your Formspree endpoint (see instructions) -->
+        <form action="https://formspree.io/f/mnngrqng" method="POST" novalidate>
+            <!-- Honeypot (anti-spam) - keep name but leave hidden -->
+            <input type="text" name="_gotcha" style="display:none">
+
+            <div class="form-group">
+                <label for="vol-name">Full name</label>
+                <input id="vol-name" name="name" type="text" required>
+            </div>
+
+            <div class="form-group">
+                <label for="vol-email">Email</label>
+                <input id="vol-email" name="_replyto" type="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="vol-phone">Phone</label>
+                <input id="vol-phone" name="phone" type="tel" placeholder="Optional">
+            </div>
+
+            <div class="form-group">
+                <label>Area(s) of interest</label>
+                <div class="checks" role="group" aria-label="Areas of interest">
+                    <label><input type="checkbox" name="interest[]" value="Evangelism"> Evangelism</label>
+                    <label><input type="checkbox" name="interest[]" value="Prayer"> Prayer</label>
+                    <label><input type="checkbox" name="interest[]" value="Community Help"> Community Help</label>
+                    <label><input type="checkbox" name="interest[]" value="Social Media"> Social Media</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="vol-message">Why do you want to get involved?</label>
+                <textarea id="vol-message" name="message" placeholder="Optional"></textarea>
+            </div>
+
+            <!-- Optional: set subject and redirect to a thank-you page -->
+            <input type="hidden" name="_subject" value="New Outreach Volunteer — SWGM">
+            <input type="hidden" name="_next" value="thanks.html">
+
+            <a link href="thanks.html" submit><button type="submit " class="submit ">Submit</button></a>
+            <p class="note ">You will be redirected to a thank-you page. Submissions are delivered to the Formspree dashboard and to the email you configure on Formspree.</p>
+        </form>
+    </main>
+</body>
+
+</html>

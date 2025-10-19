@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Presenting the Waves of Glory Daily Devotional | SWGM</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Modern, professional fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;400&family=DM+Serif+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <style>
+         :root {
+            --deep-blue: #1c2237;
+            --mid-blue: #253157;
+            --gold: #e0b354;
+            --gold-dark: #b29233;
+            --bg: #f7f8fa;
+            --white: #fff;
+            --card-shadow: 0 10px 28px 0 rgba(28, 34, 55, 0.11), 0 2px 4px 0 rgba(224, 179, 84, 0.06);
+            --radius-lg: 26px;
+            --radius: 11px;
+        }
+        
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: var(--bg);
+            color: var(--deep-blue);
+            font-family: 'Poppins', Arial, sans-serif;
+        }
+        
+        header {
+            background: linear-gradient(120deg, var(--deep-blue) 65%, var(--mid-blue) 100%);
+            color: var(--white);
+            padding: 68px 30px 40px 30px;
+            border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+            text-align: center;
+            box-shadow: 0 10px 40px 0 rgba(28, 34, 55, 0.10);
+        }
+        
+        header h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 2.5rem;
+            font-weight: 400;
+            letter-spacing: 0.01em;
+            margin: 0 0 9px 0;
+            color: var(--gold);
+            text-shadow: 0 2px 0 rgba(224, 179, 84, 0.12);
+        }
+        
+        .glow-bar {
+            width: 75px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--gold) 0%, var(--deep-blue) 100%);
+            margin: 18px auto 0 auto;
+            border-radius: 2px;
+            opacity: 0.32;
+        }
+        
+        main {
+            max-width: 600px;
+            margin: 38px auto 0 auto;
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--card-shadow);
+            padding: 56px 38px 38px 38px;
+            min-height: 300px;
+            position: relative;
+        }
+        
+        .creative-body {
+            min-height: 130px;
+            margin-bottom: 48px;
+            font-family: 'Poppins', Arial, sans-serif;
+            font-size: 1.15rem;
+            color: var(--deep-blue);
+            letter-spacing: 0.01em;
+            line-height: 2.05;
+        }
+        
+        .donate-btn {
+            display: inline-block;
+            margin: 0 auto;
+            padding: 14px 42px;
+            background: linear-gradient(90deg, var(--gold) 0%, var(--gold-dark) 100%);
+            color: var(--deep-blue);
+            font-family: 'Poppins', Arial, sans-serif;
+            font-weight: 600;
+            font-size: 1.18rem;
+            letter-spacing: 0.03em;
+            border: none;
+            border-radius: 40px;
+            box-shadow: 0 2px 12px 0 rgba(224, 179, 84, 0.11);
+            text-decoration: none;
+            transition: background 0.2s, color 0.18s, box-shadow 0.18s, transform 0.12s;
+            cursor: pointer;
+            text-align: center;
+            outline: none;
+        }
+        
+        .donate-btn:hover,
+        .donate-btn:focus {
+            background: linear-gradient(90deg, var(--deep-blue) 0%, var(--gold) 100%);
+            color: var(--white);
+            box-shadow: 0 6px 32px 0 rgba(28, 34, 55, 0.13);
+            transform: translateY(-2px) scale(1.04);
+        }
+        /* Decorative Card Effect */
+        
+        .card-deco {
+            position: absolute;
+            pointer-events: none;
+            z-index: 0;
+        }
+        
+        .card-deco.deco1 {
+            top: -40px;
+            left: -30px;
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            background: linear-gradient(120deg, var(--gold) 0%, transparent 80%);
+            opacity: 0.10;
+        }
+        
+        .card-deco.deco2 {
+            bottom: -28px;
+            right: -38px;
+            width: 75px;
+            height: 75px;
+            border-radius: 50%;
+            background: linear-gradient(60deg, var(--gold-dark) 0%, transparent 100%);
+            opacity: 0.12;
+        }
+        
+        .card-deco.deco3 {
+            top: 22px;
+            right: 22px;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: var(--gold);
+            opacity: 0.13;
+        }
+        /* Responsive Design */
+        
+        @media (max-width: 700px) {
+            header h1 {
+                font-size: 1.3rem;
+            }
+            main {
+                padding: 18px 5vw;
+            }
+            .donate-btn {
+                padding: 12px 10vw;
+                font-size: 1.03rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Presenting the Waves of Glory Daily Devotional</h1>
+        <div class="glow-bar"></div>
+    </header>
+    <main>
+        <div class="card-deco deco1"></div>
+        <div class="card-deco deco2"></div>
+        <div class="card-deco deco3"></div>
+        <div class="creative-body">
+            The waves of Glory is a daily devotional written by Pastor Emmanuel Pivadga. This books refreshes the believers spiritual life and gives the individual insight on how to start his day. This book has been a blessing to so many people and will continue
+            to be a blessing. This book has editions meaning it is published every month. Your contributions will help in printing and distribution
+            <div style="text-align:center; margin-top:38px;">
+                <a href="https://selar.com/m/SPIRITWAVE" class="donate-btn" target="_blank" rel="noopener" id="donateBtn">
+        Donate for the Book
+      </a>
+            </div>
+    </main>
+</body>
+
+</html>

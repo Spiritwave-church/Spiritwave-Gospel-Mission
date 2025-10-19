@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Spiritwave Gospel Mission (SWGM)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Fonts for modern feel -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;400&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+         :root {
+            --primary: #183b6b;
+            --primary-dark: #132c50;
+            --accent: #00cfff;
+            --bg: #f4f8fc;
+            --section-bg: #e8eef7;
+            --white: #fff;
+            --text: #1a2331;
+            --grey: #6c7a89;
+        }
+        
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto', Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        
+        section {
+            padding: 56px 20px 48px 20px;
+            background: var(--white);
+            margin: 0 auto 32px auto;
+            border-radius: 18px;
+            max-width: 1000px;
+            box-shadow: 0 6px 24px rgba(24, 59, 107, 0.08);
+            position: relative;
+        }
+        
+        #hero {
+            background: linear-gradient(120deg, var(--primary) 75%, var(--accent) 100%);
+            color: var(--white);
+            box-shadow: none;
+            margin-top: 0;
+            padding-top: 56px;
+            padding-bottom: 64px;
+            text-align: center;
+            border-radius: 0 0 28px 28px;
+            position: relative;
+        }
+        
+        #logo img {
+            max-width: 110px;
+            margin-bottom: 18px;
+        }
+        
+        #hero h1 {
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-size: 2.5rem;
+            letter-spacing: 0.02em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        #hero em {
+            font-style: italic;
+            color: var(--accent);
+            font-size: 1.18rem;
+            letter-spacing: 0.03em;
+        }
+        
+        #hero p {
+            margin: 8px 0 0 0;
+            font-weight: 500;
+        }
+        
+        nav {
+            background: var(--primary-dark);
+            padding: 0.7rem 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            margin-bottom: 36px;
+        }
+        
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: 600;
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-size: 1.05rem;
+            transition: color 0.2s;
+        }
+        
+        nav a:hover {
+            color: var(--accent);
+        }
+        
+        h2 {
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+        
+        h3 {
+            color: var(--primary-dark);
+            font-size: 1.25rem;
+            font-family: 'Montserrat', Arial, sans-serif;
+            margin-top: 32px;
+        }
+        
+        #about-us,
+        #our-pastors,
+        #gallery-purpose,
+        #announcements,
+        #contact-giving,
+        #salvation {
+            background: var(--section-bg);
+        }
+        /* Pastors section */
+        
+        #our-pastors .pastor-flex {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            flex-wrap: wrap;
+        }
+        
+        #our-pastors .pastor-photo {
+            width: 160px;
+            height: 160px;
+            background: linear-gradient(135deg, var(--primary) 65%, var(--accent) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: var(--white);
+            box-shadow: 0 2px 12px rgba(24, 59, 107, 0.09);
+            margin-bottom: 12px;
+            object-fit: cover;
+            overflow: hidden;
+        }
+        /* Gallery */
+        
+        #gallery-purpose .gallery-row {
+            display: flex;
+            gap: 18px;
+            justify-content: center;
+            margin: 30px 0 0 0;
+            flex-wrap: wrap;
+        }
+        
+        #gallery-purpose .gallery-row img {
+            width: 220px;
+            height: 140px;
+            border-radius: 12px;
+            object-fit: cover;
+            background: #cfe2ff;
+            box-shadow: 0 2px 8px rgba(24, 59, 107, 0.09);
+            transition: transform 0.2s;
+        }
+        
+        #gallery-purpose .gallery-row img:hover {
+            transform: scale(1.045);
+            box-shadow: 0 4px 18px rgba(0, 207, 255, 0.13);
+        }
+        /* Announcements */
+        
+        #announcements ul {
+            list-style: disc inside;
+            padding-left: 10px;
+            margin: 12px 0 0 0;
+        }
+        
+        #announcements li {
+            margin: 7px 0;
+            font-size: 1.08rem;
+        }
+        /* Contact and Giving */
+        
+        #contact-giving ul {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 12px 0;
+            display: flex;
+            gap: 18px;
+        }
+        
+        #contact-giving ul li a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+        
+        #contact-giving ul li a:hover {
+            color: var(--accent);
+            text-decoration: underline;
+        }
+        
+        #contact-giving .donate-btn {
+            display: inline-block;
+            padding: 12px 34px;
+            background: linear-gradient(90deg, var(--primary-dark) 60%, var(--accent) 100%);
+            color: var(--white);
+            font-weight: bold;
+            font-size: 1.13rem;
+            border: none;
+            border-radius: 7px;
+            margin-top: 8px;
+            margin-bottom: 8px;
+            text-decoration: none;
+            box-shadow: 0 2px 12px rgba(0, 207, 255, 0.11);
+            letter-spacing: 0.03em;
+            transition: background 0.2s, box-shadow 0.2s, color 0.2s;
+        }
+        
+        #contact-giving .donate-btn:hover {
+            background: linear-gradient(100deg, var(--accent) 70%, var(--primary) 100%);
+            color: var(--primary-dark);
+            box-shadow: 0 4px 16px rgba(0, 207, 255, 0.15);
+        }
+        /* Salvation section */
+        
+        #salvation {
+            background: linear-gradient(120deg, var(--accent) 15%, var(--section-bg) 100%);
+            text-align: center;
+            padding: 64px 20px 48px 20px;
+            box-shadow: 0 6px 24px rgba(0, 207, 255, 0.08);
+            border-radius: 18px;
+            margin: 0 auto 32px auto;
+            max-width: 1000px;
+            position: relative;
+        }
+        
+        #salvation h2 {
+            color: var(--primary-dark);
+            font-size: 2.1rem;
+            font-family: 'Montserrat', Arial, sans-serif;
+            margin-bottom: 12px;
+        }
+        
+        #salvation p {
+            font-size: 1.17rem;
+            color: var(--primary);
+            margin-bottom: 32px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        #salvation .member-btn {
+            display: inline-block;
+            padding: 16px 42px;
+            background: linear-gradient(90deg, var(--accent) 0%, var(--primary) 100%);
+            color: var(--white);
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-weight: 700;
+            font-size: 1.19rem;
+            border: none;
+            border-radius: 30px;
+            box-shadow: 0 2px 14px 0 var(--accent);
+            text-decoration: none;
+            transition: background 0.2s, color 0.18s, box-shadow 0.18s, transform 0.12s;
+            cursor: pointer;
+            text-align: center;
+            outline: none;
+            margin-top: 18px;
+            margin-bottom: 10px;
+            letter-spacing: 0.04em;
+        }
+        
+        #salvation .member-btn:hover,
+        #salvation .member-btn:focus {
+            background: linear-gradient(90deg, var(--primary) 0%, var(--accent) 100%);
+            color: var(--white);
+            box-shadow: 0 8px 32px 0 var(--accent);
+            transform: translateY(-2px) scale(1.04);
+        }
+        /* Responsive Design */
+        
+        @media (max-width: 900px) {
+            section {
+                max-width: 98vw;
+            }
+            #gallery-purpose .gallery-row img {
+                width: 170px;
+                height: 110px;
+            }
+            #our-pastors .pastor-photo {
+                width: 120px;
+                height: 120px;
+            }
+            #salvation {
+                padding: 36px 7vw 30px 7vw;
+            }
+        }
+        
+        @media (max-width: 600px) {
+            #hero h1 {
+                font-size: 1.45rem;
+            }
+            h2 {
+                font-size: 1.2rem;
+            }
+            section {
+                padding: 34px 6px 30px 6px;
+            }
+            nav {
+                font-size: 0.99rem;
+            }
+            #gallery-purpose .gallery-row {
+                gap: 8px;
+            }
+            #gallery-purpose .gallery-row img {
+                width: 96vw;
+                height: 70vw;
+                max-width: 330px;
+                max-height: 160px;
+            }
+            #our-pastors .pastor-flex {
+                flex-direction: column;
+                gap: 12px;
+            }
+            #our-pastors .pastor-photo {
+                width: 90px;
+                height: 90px;
+            }
+            #salvation h2 {
+                font-size: 1.1rem;
+            }
+            #salvation p {
+                font-size: 1.01rem;
+            }
+            #salvation .member-btn {
+                padding: 13px 12vw;
+                font-size: 1.07rem;
+            }
+        }
+        /* Section dividers */
+        
+        section:not(:first-child)::before {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent) 0%, var(--primary) 100%);
+            margin: 0 auto 26px auto;
+            border-radius: 2px;
+            opacity: 0.26;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION (optional, for smooth scroll, can be removed if not needed) -->
+    <nav>
+        <a href="#hero">Home</a>
+        <a href="#about-us">About</a>
+        <a href="#our-pastors">Pastors</a>
+        <a href="#gallery-purpose">Gallery</a>
+        <a href="#announcements">Announcements</a>
+        <a href="#salvation">Salvation/Online Member</a>
+        <a href="#contact-giving">Contact/Give</a>
+    </nav>
+
+    <!-- 1. Hero / Welcome Section -->
+    <section id="hero">
+        <div id="logo">
+            <!-- Paste your logo img here -->
+            <img src="c:\Users\PATOR EMMANUEL\3D Objects\.vscode\SWGM PNG.png" alt="SWGM Logo">
+            <h1>Spiritwave Gospel Mission (SWGM)</h1>
+            <p><em>Reviving the saints and reaching the world for Christ</em></p>
+            <p>Hosted by: Pastor &amp; Pastor Mrs. Pivadga</p>
+        </div>
+    </section>
+
+    <!-- 2. About Us Section -->
+    <section id="about-us">
+        <h2>About Our Church</h2>
+        <p>
+            Spiritwave Gospel Mission is a vibrant community of believers passionate about worship, fellowship, and service. Our vision is to revive the saints and reach the world for Christ, creating an environment where everyone can grow in faith and purpose. Spiritwave
+            Gospel Mission exists to revive hearts through worship, teaching and compassionate outreach. We prioritize prayer & Holy Spirit-led ministry. Spiritwave Gospel Mission is a vibrant community of believers passionate about worship, fellowship,
+            and service. Our vision is to revive the saints and reach the world for Christ, creating an environment where everyone can grow in faith and purpose. We bring you the raw undiluted word of God, practical teachings, and a loving community to
+            support your spiritual journey. Join us for inspiring worship, impactful sermons, and life changing encounters. Experience the power of God at SWGM!
+        </p>
+    </section>
+
+    <!-- 3. Our Pastors Section -->
+    <section id="our-pastors">
+        <h2>Meet Our Founders</h2>
+        <div class="pastor-flex">
+            <!-- Photo placeholder for pastors -->
+            <div class="pastor-photo">
+                <img src="c:\Users\PATOR EMMANUEL\Desktop\MAX NEW WORK\PASTORS PFP.jpg" alt="Pastor" style="width:100%;height:100%">
+            </div>
+
+            <div style="flex:1; min-width:200px;">
+                <p>
+                    <!-- Write about Pastor & Pastor Mrs. Pivadga here -->
+                    Pastor and Pastor Mrs. Pivadga are dedicated shepherds with a heart for God's people. Their leadership, vision, and compassion inspire the Spiritwave family to greater heights in faith and service. Pastor and Pastor Mrs. Pivadga are dedicated shepherds
+                    with a heart for God's people. Their leadership, vision, and compassion inspire the Spiritwave family to greater heights in faith and service. The Founder of Spiritwave Gospel Mission- PASTOR EMMANUEL PIVADGA" a called anointed servant
+                    of God called to preach the gospel of Christ to the lost and to make disciples of all nations in Nigeria and all over the world. He is a man of God with a passion for souls and a heart for the things of God. He is an apostle who teaches
+                    God's word with Clarity. He is married to Pastor Mrs Pivadga and he's blessed with four sons.He is a worshipper & Instumentalist, and he uses his talent for the advancment of God's Kingdom. He has won many souls for the Lord and has
+                    brought people to the Knowledge of our Lord Jesus Christ.
+                </p>
+                <p>Acts 1:8 - But you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Gallery & Purpose Section -->
+    <section id="gallery-purpose">
+        <h2>Our Purpose</h2>
+        <p>
+            At SWGM, our purpose is to ignite passion for Christ, empower believers, and impact our community and the nations with the Gospel.
+        </p>
+        <div class="gallery-row">
+            <img src="c:\Users\PATOR EMMANUEL\Pictures\vlcsnap-2024-01-13-04h36m21s797.png" alt="Gallery image 1">
+            <img src="c:\Users\PATOR EMMANUEL\Pictures\vlcsnap-2024-06-11-11h47m18s596.png" alt="Gallery image 2">
+            <img src="c:\Users\PATOR EMMANUEL\Pictures\vlcsnap-2025-10-15-16h35m29s467.png" alt="Gallery image 3">
+        </div>
+    </section>
+
+    <!-- 5. Announcements Section -->
+    <section id="announcements">
+        <h2>Announcements</h2>
+        <ul>
+            <li>Welcome to our new website!</li>
+            <li>Sundays - 9AM</li>
+            <li>Remain Blessed</li>
+            <!-- Add your own announcements here -->
+        </ul>
+    </section>
+
+    <!-- 6. Salvation / Online Membership Section -->
+    <section id="salvation">
+        <h2>Call to Salvation & Become an Online Member</h2>
+        <p>
+            Are you ready to experience the love and grace of Jesus Christ? The greatest decision anyone can make is to accept Christ as Lord and Savior. We invite you to take this step of faith, and become part of God's family.<br><br>
+            <strong>Spiritwave Gospel Mission</strong> welcomes you to join us, no matter where you are in the world. Become an official online member and stay connected, grow in faith, and participate in our global church family.
+        </p>
+        <a href="join.html" class="member-btn">Become an Online Member</a>
+    </section>
+
+    <!-- 7. Contact & Giving Section -->
+    <section id="contact-giving">
+        <h2>Contact & Visit Us</h2>
+        <p>
+            <strong>Service Times:</strong> Sundays at 8:00am<br>
+            <strong>Location:</strong> 5 Iresi Street, Orile Agege, Lagos, Nigeria.<br>
+            <strong>Email:</strong> spiritwavegospelmission@gmailcom<br>
+            <strong>Phone:</strong>+23480818258<br>
+        </p>
+        <h3>Connect With Us</h3>
+        <ul>
+            <li><a href="https://web.facebook.com/SpiritWaveGospelMission">Facebook</a></li>
+
+            <li><a href="https://www.youtube.com/@spiritwavegospelmission3774">YouTube</a></li>
+        </ul>
+        <h3>Support Our Mission</h3>
+        <a href="donate2.html" class="donate-btn">Donate</a>
+        <p style="font-size:0.8em; color:#888;">(Account details will be provided on the donation page.)</p>
+    </section>
+
+</body>
+
+</html>
+
+</html>
